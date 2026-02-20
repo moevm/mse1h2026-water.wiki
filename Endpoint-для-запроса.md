@@ -36,7 +36,7 @@ GET /water-info?lat=55.75&lon=37.62
 
 ### ****Для установки зависимостей выполнить:****
 
-pip install fastapi uvicorn
+pip install -r requirements.txt
 
 ### ****Для запуска приложения выполнить:****
 
