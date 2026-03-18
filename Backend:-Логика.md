@@ -69,6 +69,8 @@ Get Eutrophication Stats
 
 ## Инструкциии по запуску
 
+Задайте в env (переменные окружения) имя проекта EE (Google Earth Engine) для EE_PROJECT_NAME, если у Вас нет доступа к mseml-488016
+
 `python back\app.py`
 
 или
