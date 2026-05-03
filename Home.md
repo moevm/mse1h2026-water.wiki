@@ -61,3 +61,6 @@ Welcome to the mse1h2026-water wiki!
 * [пример работы с OSM](https://github.com/moevm/mse1h2026-water/wiki/Open-Data-Integration)
 * [пример работы с GEE API](https://github.com/moevm/mse1h2026-water/wiki/Использование-GEE-API)
 * [модель](https://github.com/moevm/mse1h2026-water/wiki/Классификатор-типов-водоемов-с-помощью-CV) 
+
+### Навигация по wiki
+[[Navigation]]
