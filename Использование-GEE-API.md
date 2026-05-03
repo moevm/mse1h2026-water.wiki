@@ -23,28 +23,31 @@ Google Earth Engine API (Для получения спутниковых сни
 и временем поиска по умолчанию равным от `2023-06-01` до `2023-08-31` (радиус снимка 10 километров) на выход получаем JSON-файл:
 
     {
-        "image_id": "COPERNICUS/S2_SR_HARMONIZED/20230612T091559_20230612T091849_T35VPG",
-        "satellite": "Sentinel-2",
-        "collection": "COPERNICUS/S2_SR_HARMONIZED",
-        "acquisition_date": "GS2B_20230612T091559_032723_N05.09",
-        "cloud_percentage": 6.060253,
-        "coordinates_center": {
-            "longitude": 30.3141,
-            "latitude": 59.9386
-        },
-        "buffer_km": 10,
-        "date_range": {
-            "start": "2023-06-01",
-            "end": "2023-08-31"
-        },
-        "thumbnail_url": "https://earthengine.googleapis.com/v1/projects/mseml-488016/thumbnails/5942b220896d79f915f884daea4aac5e-393a69b0dcab4b0db964b2c52b0f406e:getPixels",
-        "bands_used": [
-            "B4",
-            "B3",
-            "B2"
-        ],
-        "created_at": "2026-02-21T18:28:03.807610"
+     "image_id": "COPERNICUS/S2_SR_HARMONIZED/20250604T093029_20250604T093032_T35VPG",
+     "satellite": "Sentinel-2",
+     "collection": "COPERNICUS/S2_SR_HARMONIZED",
+     "acquisition_date": "GS2B_20250604T093029_043062_N05.11",
+     "cloud_percentage": 13.909246,
+     "coordinates_center": {
+        "longitude": 30.314997,
+        "latitude": 59.938784
+     },
+     "buffer_km": 6,
+     "date_range": {
+        "start": "2025-06-01",
+        "end": "2025-08-31"
+     },
+     "thumbnail_url": "https://earthengine.googleapis.com/v1/projects/mseml-488016/thumbnails/590781eabb3ba65ff3aea8541aae2aef-a060c66295c7272cdb5893a7cdd82563:getPixels",
+     "bands_used": [
+        "B4",
+        "B3",
+        "B2",
+        "B8",
+        "B11"
+     ],
+     "created_at": "2026-05-03T20:26:20.996922"
     }
+  
 
 Если перейти по ссылке получим следующие изображение:
 
