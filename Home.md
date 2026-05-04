@@ -1,5 +1,8 @@
 Welcome to the mse1h2026-water wiki!
 ## О проекте
+### Навигация по wiki
+[[Navigation]]
+
 ### Постановка задачи
 Основная проблема:  
 получение типа водоема и его экологического статуса по координатам (широта и долгота)  
@@ -62,5 +65,3 @@ Welcome to the mse1h2026-water wiki!
 * [пример работы с GEE API](https://github.com/moevm/mse1h2026-water/wiki/Использование-GEE-API)
 * [модель](https://github.com/moevm/mse1h2026-water/wiki/Классификатор-типов-водоемов-с-помощью-CV) 
 
-### Навигация по wiki
-[[Navigation]]
