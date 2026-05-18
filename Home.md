@@ -25,6 +25,8 @@ Welcome to the mse1h2026-water wiki!
 
 
 Технологии: Python, scikit-learn / TensorFlow, Google Earth Engine API, FastAPI.
+Ограничения: Радиус 6 км, изображения со спутника Sentinel-2
+
 ### Сценарии использования
 Основной сценарий использования:
 1. Пользователь вводит координаты и нажимает на кнопку проверки
